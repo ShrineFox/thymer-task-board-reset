@@ -21,7 +21,9 @@ You can view the ``Last Reset`` date if you give the board a property named ``La
 2. Choose "Add Plugin" and "Install from URL," then put this URL: https://github.com/ShrineFox/thymer-task-board-reset
 
 ## Optional: Add Formatting
-If you want the ``Reset After`` property to be shown on your cards with a prefix and suffix like ``Every {x} days``, do the following.
+Suppose that you want a visual representation of how often a task resets.
+The following ``Reset Frequency`` formula takes the ``Reset After`` numerical value and represents it with text.
+So if you want the ``Reset Frequency`` property to be shown on your cards with a prefix and suffix like ``Every {x} days``, do the following.
 
 1. Create a new property in your board. ``Board Settings > Properties > Add Property > Formula``
 2. Name the new formula ``Reset Frequency`` and go to the formula's code editor. Paste the following code:
