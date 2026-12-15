@@ -1,0 +1,5 @@
+{
+	"name": "Task Board Reset",
+	"icon": "ti-puzzle",
+	"description": "Moves pages in a Board from Done to Not Done after a set number of days (using a property named Reset After). Tracks the time since the card was last moved to the Done category."
+}

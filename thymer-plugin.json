@@ -1,0 +1,13 @@
+{
+  "manifestVersion": 1,
+  "id": "shrinefox.task-board-reset",
+  "name": "Task Board Reset",
+  "author": "ShrineFox",
+  "version": "1.0.0",
+  "type": "global",
+  "description": "Moves pages in a Board from Done to Not Done after a set number of days (using a property named Reset After). Tracks the time since the card was last moved to the Done category.",
+  "files": {
+    "config": "plugin.json",
+    "js": "plugin.js"
+  }
+}
